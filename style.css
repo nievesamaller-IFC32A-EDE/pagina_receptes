@@ -1,0 +1,315 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #171717;
+  background: #fff;
+}
+
+/* Barra superior */
+header {
+  background: #ffe8d6;
+  padding: 12px 5%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 17px;
+}
+
+/* Receta destacada */
+.hero {
+  display: flex;
+  align-items: center;
+  min-height: 390px;
+  padding: 40px 150px;
+  background-color: #edede7;
+  background-image: url("croissant.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 50px;
+}
+.hero {
+  justify-content: flex-end;   /* mueve el texto a la derecha */
+  padding-right: 100px;        /* separación del borde */
+}
+
+.hero-category {
+  font-size: 22px;             /* "UnHealthy" */
+}
+
+.hero h1 {
+  font-size: 56px;             /* título */
+  font-weight: normal;         /* "Mni Croissants" fino */
+  line-height: 1.2;
+  margin: 10px 0 24px;
+}
+
+.hero h1 strong {
+  display: block;              /* "quick munchies" baja de línea */
+  font-weight: bold;
+}
+
+.hero .btn {
+  font-size: 20px;             /* botón */
+  padding: 10px 28px;
+}
+
+/* Enlaces de categorías */
+.categories {
+  display: flex;
+  justify-content: space-evenly;   /* alineado a la izquierda */
+  align-items: center;
+  gap: 5px;
+  padding: 18px 5%;
+  border-bottom: 0px solid #555; /* línea inferior */
+  font-size: 14px;
+}
+
+.categories span {
+  color: #777;                   /* texto gris */
+}
+
+.categories a {
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;         /* sin subrayado */
+}
+
+.categories a:hover {
+  color: #d4946f;
+}
+
+/* Secciones y tarjetas */
+main {
+  width: min(90%, 1000px);
+  margin: 0 auto;
+  padding: 24px 0;
+}
+
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.recipe-card img {
+  width: 100%;
+  aspect-ratio: 1.6;
+  object-fit: cover;
+  background: #f5e9e3;
+  border-radius: 50px;
+}
+
+.recipe-card h3 {
+  margin: 8px 0 4px;
+}
+
+/* Secciones y tarjetas 2.0 */
+
+.recipe-card2 img {
+  width: 100%;
+  aspect-ratio: 1.6;
+  object-fit: cover;
+  background: #000000;
+  border-radius: 50px;
+  opacity: 0.8;
+}
+
+img2:hover {
+  box-shadow: 0 0 2px 1px rgba(5, 1, 0, 0.5);
+}
+
+.recipe-card2 h3 {
+  margin: 8px 0 4px;
+
+}
+
+.bottomleft {
+  position: relative;
+  bottom: 58px;
+  left: 12px;
+  font-size: 23px;
+}
+
+/* Suscripción */
+.newsletter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin: 40px 0;
+  padding: 45px 40px;
+  border-radius: 28px;
+  background: #cb997e;
+}
+
+.newsletter h2 {
+  font-size: 24px;
+  font-weight: normal;
+  margin: 0 0 8px;
+}
+
+.newsletter p {
+  max-width: 280px;
+  font-size: 14px;
+  margin: 0;
+}
+
+.newsletter-form {
+  display: flex;
+  border: 1px solid #ffe8d6;
+  border-radius: 50px;
+}
+
+.newsletter-form input {
+  width: 140px;
+  min-width: 0;
+  padding: 6px 14px;
+  border: none;
+  background: transparent;
+  color: #000;
+}
+
+.newsletter-form input::placeholder {
+  color: #000;
+}
+
+.newsletter-form button {
+  padding: 6px 40px;
+  border: none;
+  border-radius: 50px;
+  background: #ffe8d6;
+  cursor: pointer;
+}
+
+/* Autor */
+.author {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  padding: 50px 10%;
+  background: #dfc1ad;
+}
+
+.author-photo {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;        /* círculo */
+  object-fit: cover;         /* la foto no se deforma */
+  background: #f3e9e3;
+}
+
+.author-text {
+  max-width: 360px;
+}
+
+.author-label {
+  font-size: 12px;
+  font-weight: bold;
+  margin: 0 0 4px;
+}
+
+.author h2 {
+  font-size: 34px;
+  font-weight: normal;
+  margin: 0 0 6px;
+}
+
+.author-text p:last-child {
+  font-size: 12px;
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* Pie de página */
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 30px 5%;
+  background: #ffe8d6;
+}
+
+.footer-menu {
+  display: flex;
+  gap: 18px;
+  margin-top: 10px;
+}
+
+.footer-menu a {
+  font-size: 11px;
+  color: #000;
+  text-decoration: none;
+  padding-bottom: 4px;
+}
+
+.footer-menu a.active {
+  color: #aaa59a;
+  border-bottom: 2px solid #aaa59a;
+}
+
+.social {
+  display: flex;
+  gap: 8px;
+}
+
+.social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #000;
+  color: #fff;
+  font-size: 11px;
+  text-decoration: none;
+}
+
+/* Adaptación para móviles */
+
+@media (max-width: 700px) {
+  .hero {
+    padding: 40px 24px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .categories {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+    .hero h1 {
+    font-size: 36px;
+  }
+  .newsletter {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+  }
+
+  .newsletter-form button {
+    padding: 6px 20px;
+  }
+   .author {
+    flex-direction: column;
+    text-align: center;
+    gap: 24px;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
